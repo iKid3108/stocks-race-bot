@@ -1,6 +1,8 @@
 # Stocks Race Bot
 
-[![make.fun bounty](https://make.fun/bounty/stocks-race-24h-20261201-0400)](https://make.fun/bounty/stocks-race-24h-20261201-0400)
+[![make.fun · stocks-race-24h-20261201-0400](https://make.fun/badge/stocks-race-24h-20261201-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261201-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261201-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261201-0400/iKid3108/stocks-race-bot/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261201-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261201-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261201-0400/iKid3108/stocks-race-bot/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261201-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261201-0400)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A deterministic trading bot for the make.fun 24-hour stocks race. It trades
